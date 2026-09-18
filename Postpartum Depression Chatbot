@@ -15,7 +15,7 @@ openai.api_key = "OPENAI API KEY"
 messages = [{"role": "system", "content": "You are a Trusted Friend"}]
 
 def CustomChatGPT(user_input):
-    # Your logic to use the dataset goes here
+    # logic to use the dataset 
     for entry in data['intents']:
         for pattern in entry.get('patterns', []):
             if user_input.lower() in pattern.lower():
